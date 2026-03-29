@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hairbase Salon • Failsworth Manchester • Established 29 Years</title>
+    <meta name="description" content="Hairbase Salon - Colour specialists & hair extensions in Failsworth, Manchester. Established 29+ years. Bold colour, quality extensions & professional cuts.">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --black: #0a0a0a;
+            --gold: #d4a843;
+            --cream: #f5e8c7;
+            --brown: #3c2f2f;
+            --white: #f8f4ed;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { background:var(--black); color:var(--white); font-family:'Inter',sans-serif; }
+        
+        /* NAV */
+        nav {
+            position:fixed; top:0; width:100%; z-index:999;
+            background:rgba(10,10,10,0.95); backdrop-filter:blur(20px);
+            border-bottom:1px solid rgba(212,168,67,0.3);
+            padding:0 5%; height:70px;
+            display:flex; align-items:center; justify-content:space-between;
+        }
+        .nav-logo {
+            font-family:'Bebas Neue',sans-serif; font-size:1.8rem;
+            letter-spacing:3px; color:var(--gold);
+        }
+        .nav-links { display:flex; gap:40px; list-style:none; }
+        .nav-links a {
+            color:var(--white); text-decoration:none; font-size:0.9rem;
+            letter-spacing:2px; text-transform:uppercase;
+        }
+        .nav-book {
+            background:var(--gold); color:#000; padding:12px 32px;
+            font-weight:600; border-radius:4px; text-decoration:none;
+        }
+
+        /* HERO */
+        .hero {
+            min-height:100vh; display:flex; align-items:center;
+            padding:0 8%; position:relative; overflow:hidden;
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)), url('https://picsum.photos/id/1015/2000/1200') center/cover;
+        }
+        .hero-content {
+            max-width:900px; position:relative; z-index:2;
+        }
+        .hero-eyebrow {
+            color:var(--gold); letter-spacing:4px; font-size:0.95rem; margin-bottom:20px;
+        }
+        .hero h1 {
+            font-family:'Bebas Neue',sans-serif; font-size:clamp(4.5rem, 12vw, 9rem);
+            line-height:0.9; letter-spacing:2px;
+        }
+        .hero p {
+            font-size:1.3rem; max-width:520px; margin:30px 0 40px; opacity:0.9;
+        }
+        .btn {
+            background:var(--gold); color:#000; padding:18px 48px;
+            font-size:1.1rem; font-weight:600; border:none; border-radius:4px;
+            cursor:pointer; transition:all 0.3s;
+        }
+        .btn:hover { background:#e5b55a; transform:scale(1.05); }
+
+        /* MARQUEE */
+        .marquee {
+            background:var(--gold); color:#000; padding:12px 0; overflow:hidden;
+            font-family:'Bebas Neue',sans-serif; font-size:1.1rem; letter-spacing:4px;
+        }
+        .marquee-track {
+            display:flex; animation:marquee 25s linear infinite;
+        }
+        @keyframes marquee {
+            from { transform:translateX(0); }
+            to { transform:translateX(-50%); }
+        }
+
+        /* SECTIONS */
+        .section { padding:100px 8%; max-width:1400px; margin:0 auto; }
+        .s-label { color:var(--gold); letter-spacing:5px; font-size:0.85rem; margin-bottom:12px; }
+        h2 { font-family:'Bebas Neue',sans-serif; font-size:3.5rem; margin-bottom:60px; }
+
+        /* SERVICES GRID */
+        .services-grid {
+            display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:30px;
+        }
+        .srv {
+            background:#1a1a1a; padding:40px; border:1px solid #333;
+        }
+
+        /* GALLERY */
+        .masonry {
+            columns:3; gap:15px;
+        }
+        .masonry-item {
+            break-inside:avoid; margin-bottom:15px; border-radius:8px; overflow:hidden;
+        }
+
+        /* FOOTER */
+        footer {
+            background:#111; padding:80px 8% 40px; text-align:center;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+    <div class="nav-logo">HAIRBASE</div>
+    <ul class="nav-links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#book">Book Now</a></li>
+    </ul>
+    <a href="#book" class="nav-book">BOOK APPOINTMENT</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-content">
+        <div class="hero-eyebrow">ESTABLISHED 29+ YEARS • FAILSWORTH, MANCHESTER</div>
+        <h1>COLOUR SPECIALISTS<br>HAIR EXTENSIONS</h1>
+        <p>Bold, beautiful hair transformations since 1995. Colour corrections, premium extensions & professional cuts that deliver results.</p>
+        <button onclick="document.getElementById('book').scrollIntoView({behavior:'smooth'})" class="btn">BOOK YOUR TRANSFORMATION</button>
+    </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee">
+    <div class="marquee-track">
+        <span>COLOUR SPECIALISTS • HAIR EXTENSIONS • EST 29 YEARS • FAILSWORTH MANCHESTER • </span>
+        <span>COLOUR SPECIALISTS • HAIR EXTENSIONS • EST 29 YEARS • FAILSWORTH MANCHESTER • </span>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<div class="section" id="about">
+    <div class="s-label">29+ YEARS OF EXCELLENCE</div>
+    <h2>Trusted local hair salon in Failsworth</h2>
+    <p style="max-width:700px; font-size:1.15rem; line-height:1.8;">
+        Hairbase Salon has been serving the Failsworth and Greater Manchester community for nearly three decades. 
+        We specialise in vibrant colour work, seamless hair extensions, and precision cuts that make you look and feel your best.
+    </p>
+</div>
+
+<!-- SERVICES -->
+<div class="section" style="background:#1a1a1a;" id="services">
+    <div class="s-label">OUR EXPERTISE</div>
+    <h2 style="color:white;">Services</h2>
+    <div class="services-grid">
+        <div class="srv">
+            <h3 style="color:var(--gold);">Colour Specialists</h3>
+            <p>Balayage, highlights, full colour, corrections & toning. Bold or natural — we deliver flawless results.</p>
+        </div>
+        <div class="srv">
+            <h3 style="color:var(--gold);">Hair Extensions</h3>
+            <p>Premium wefts, tape-ins & nano tips for instant volume and length that looks completely natural.</p>
+        </div>
+        <div class="srv">
+            <h3 style="color:var(--gold);">Cuts & Styling</h3>
+            <p>Precision cuts, layered styles, blow-dries and updos for everyday confidence or special occasions.</p>
+        </div>
+    </div>
+</div>
+
+<!-- GALLERY -->
+<div class="section" id="gallery">
+    <div class="s-label">REAL RESULTS</div>
+    <h2>Transformations</h2>
+    <div class="masonry">
+        <div class="masonry-item"><img src="https://picsum.photos/id/1015/600/800" style="width:100%; display:block;" alt="Blonde transformation"></div>
+        <div class="masonry-item"><img src="https://picsum.photos/id/201/600/400" style="width:100%; display:block;" alt="Hair extensions"></div>
+        <div class="masonry-item"><img src="https://picsum.photos/id/237/600/700" style="width:100%; display:block;" alt="Colour work"></div>
+        <!-- Add more as needed -->
+    </div>
+</div>
+
+<!-- BOOKING -->
+<div class="section" id="book" style="background:#1a1a1a; text-align:center;">
+    <h2 style="color:white;">Ready for your next hair transformation?</h2>
+    <p style="max-width:600px; margin:0 auto 40px; font-size:1.2rem;">Call us on <strong>0161 688 7311</strong> or book directly online. Open Tuesday to Saturday.</p>
+    <button onclick="alert('Booking system would go here in the real version')" class="btn" style="font-size:1.3rem; padding:22px 60px;">BOOK APPOINTMENT</button>
+</div>
+
+<!-- FOOTER -->
+<footer style="background:#111; padding:60px 8% 40px; text-align:center;">
+    <p style="font-size:1.1rem;">Hairbase Salon • 662 Oldham Road, Failsworth, Manchester M35 9DU</p>
+    <p style="margin:20px 0;">0161 688 7311 • Open Tues–Sat</p>
+    <p style="opacity:0.6;">© Hairbase Salon 2026 • Established 1995</p>
+</footer>
+
+</body>
+  </html>
